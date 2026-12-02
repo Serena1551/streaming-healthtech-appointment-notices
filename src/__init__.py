@@ -1,0 +1,1 @@
+"""Appointment streaming example package."""

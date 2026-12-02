@@ -1,0 +1,19 @@
+# streaming-healthtech-appointment-notices
+
+> Stream patient-safe appointment operation notices to a healthtech UI with a deterministic review boundary.
+
+## What this repository proves
+
+User outcome: A compact architecture decision showing a typed appointment workflow and streamed operational notice.
+Use case: healthtech-appointment-stream
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: chat.completions
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_appointment_stream.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
